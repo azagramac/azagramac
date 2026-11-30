@@ -3,6 +3,7 @@
  - [🐧 Custom Linux Kernel](https://github.com/azagramac/linux-kernel)
  - [🛡️ Centinela](https://centinela.azagra.dev)
  - [⛅️ Breezy-weather](https://hosted.weblate.org/changes/?user=AzagraMac&action=2&action=5) - [Android App](https://github.com/breezy-weather/breezy-weather/releases)
+ - [🔊 Music](https://github.com/azagramac/music-app-android) - Android App, Hi-Fi, Hi-res, Material 3 Exprensive
  - [B Duinocoin, Telegram Bot](https://duinocoin.com/apps.html) - [🤖 Telegram bot](https://github.com/azagramac/DuinoCoinTelegramBot)
  - [🐳 Wireguard docker](https://github.com/azagramac/wireguard-docker) - [🐳 AdguardHome docker](https://github.com/azagramac/adguardhome-docker)
 
